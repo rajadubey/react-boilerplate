@@ -1,0 +1,23 @@
+{
+    "apps": [
+        {
+            "name": "REACT-FE",
+            "cwd": "/mnt/REACT-FE-dist",
+            "script": "node_modules/next/dist/bin/next",
+			"args": "start -p 4201",
+            "log_date_format": "YYYY-MM-DD HH:mm:ss",
+            "instances": 1,
+            "min_uptime": "200s",
+            "max_restarts": 15,
+            "max_memory_restart": "1024M",
+            "watch": false,
+            "autorestart": true,
+            "env": {
+                "NODE_ENV": "production",
+                "PLATFORM": "WEB_SITE",
+                "DOMAIN": "BUYER",
+				"DEPLOYMENT_MODE": "START"
+            }
+        }
+    ]
+}

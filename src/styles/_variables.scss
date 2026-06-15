@@ -1,0 +1,9 @@
+// SCSS variables (build-time). Runtime/themeable tokens belong in src/themes/theme.css.
+$font-family-base: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+$spacing-unit: 0.25rem;
+
+$breakpoint-sm: 640px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;

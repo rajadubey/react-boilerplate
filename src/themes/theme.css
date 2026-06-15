@@ -1,0 +1,25 @@
+/* Design tokens — consumed by Tailwind v4 via @theme.
+   Use as utilities: bg-primary, text-foreground, etc. */
+@theme {
+	--color-primary: oklch(0.55 0.2 260);
+	--color-primary-foreground: oklch(0.98 0 0);
+	--color-secondary: oklch(0.9 0.02 260);
+	--color-secondary-foreground: oklch(0.25 0.02 260);
+
+	--color-background: oklch(1 0 0);
+	--color-foreground: oklch(0.2 0.01 260);
+	--color-muted: oklch(0.96 0.005 260);
+	--color-muted-foreground: oklch(0.5 0.01 260);
+	--color-border: oklch(0.9 0.005 260);
+
+	--radius-card: 0.75rem;
+}
+
+/* Dark theme overrides (toggled by adding .dark on <html>) */
+.dark {
+	--color-background: oklch(0.18 0.01 260);
+	--color-foreground: oklch(0.95 0.005 260);
+	--color-muted: oklch(0.25 0.01 260);
+	--color-muted-foreground: oklch(0.65 0.01 260);
+	--color-border: oklch(0.3 0.01 260);
+}

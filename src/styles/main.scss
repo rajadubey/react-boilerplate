@@ -1,0 +1,19 @@
+// Global SCSS entry — custom (non-Tailwind) styles live here.
+// Tailwind itself is loaded via src/styles/tailwind.css.
+@use './variables' as *;
+@use './mixins' as *;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: $font-family-base;
+}
